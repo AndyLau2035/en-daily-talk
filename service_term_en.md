@@ -1,10 +1,10 @@
-**Last updated: December 7, 2026**
+**Last updated: December 29, 2026**
 
 ## 1. About this agreement
 
-1. This Terms of Use agreement (“Agreement”) is between you and Speak Daily (the “App”) for use of the App. The App helps elementary students practice everyday English. If the user is a minor, a parent or guardian reads and agrees, and is responsible for that use.
+1. This Terms of Use agreement (“Agreement”) is between you and Speak Daily (the “App”) for use of the App. The App helps children and adults practice everyday English.
 
-2. When a parent or guardian taps Agree in the App, they have read, understood, and agreed to this Agreement and the Privacy Policy. Downloading or installing the App alone is not agreement. If you do not agree, do not use the App.
+2. When you tap Agree in the App, you have read, understood, and agreed to this Agreement and the Privacy Policy. Downloading or installing the App alone is not agreement. If you do not agree, do not use the App. If you are under the age of majority, a parent or guardian should read this Agreement and decide whether to agree.
 
 ## 2. The service
 
@@ -32,11 +32,11 @@
 
    - harm the rights of the developer or anyone else.
 
-## 4. Parents and users
+## 4. Your responsibilities
 
-1. Before a minor uses the App, a parent or guardian reads this Agreement and the Privacy Policy and decides whether to agree.
+1. Follow this Agreement and the Privacy Policy.
 
-2. Choose a nickname suitable for a child to see. Do not enter real identity information.
+2. The nickname is shown only on this device. Do not enter a real name, phone number, address, or other identity information.
 
 3. Keep the device safe. You are responsible for what happens if the device is shared, lost, or used by someone else without permission.
 
@@ -52,7 +52,7 @@
 
 2. To the extent the law allows, the developer is not liable for interruption, lost progress, or indirect loss caused by device failure, system differences, mistakes, force majeure, or other causes beyond reasonable control.
 
-3. The conversations are for children to learn and practice. They do not replace school courses or other professional advice.
+3. The conversations are for learning and practice. They do not replace school courses or other professional advice.
 
 ## 7. Intellectual property
 
@@ -64,7 +64,7 @@
 
 1. The developer may update this Agreement when the law or the service changes, and will show the update in the App. The date at the top changes with it.
 
-2. If an update changes the rights or duties of either side, the App asks a parent or guardian to agree again. Until then, the App cannot be used.
+2. If an update changes the rights or duties of either side, the App asks you to agree again. Until then, the App cannot be used.
 
 3. You may delete the App at any time. Progress and settings stored on the device may be removed.
 
